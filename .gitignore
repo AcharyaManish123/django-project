@@ -1,0 +1,47 @@
+# Python
+# ========================
+
+# Byte-compiled files
+__pycache__/
+*.py[co]
+
+# Virtual environment
+.env
+env/
+venv/
+
+# Distribution and packaging files
+build/
+dist/
+*.egg-info/
+
+
+# Django
+# ========================
+
+# SQLite database
+db.sqlite3
+
+# Log files
+*.log
+
+# Sensitive local settings (adjust filename as needed)
+local_settings.py
+
+# Generated static and media files
+# Depending on your project setup, you may need to change these paths.
+/static/
+/media/
+
+
+# Editors and OS
+# ========================
+
+# JetBrains IDEs (PyCharm, etc.)
+.idea/
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
